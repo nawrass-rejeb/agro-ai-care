@@ -1,0 +1,79 @@
+name: agro_ai_care
+description: "Application de détection des maladies des plantes par IA."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # IA locale TFLite
+  tflite_flutter: 0.12.1
+  image: ^4.0.17
+
+  # Images
+  image_picker: ^1.0.4
+  camera: ^0.10.5
+
+  # API REST
+  dio: ^5.4.0
+  http: ^1.1.0
+
+  # Base de données locale
+  sqflite: ^2.3.2
+  path: ^1.9.0
+
+  # Authentification
+  shared_preferences: ^2.2.2
+  flutter_secure_storage: ^9.0.0
+  bcrypt: ^1.1.3        
+  
+
+  # State management
+  provider: ^6.1.1
+
+  # UI
+  google_fonts: ^6.2.1
+  flutter_animate: ^4.5.0
+  shimmer: ^3.0.0
+  fl_chart: ^0.69.0
+
+  # Utils
+  intl: ^0.20.2
+  uuid: ^4.3.3
+  permission_handler: ^11.3.0
+  connectivity_plus: ^6.0.3
+  path_provider: ^2.1.2
+
+  # Notifications Push Firebase
+  firebase_core: ^3.6.0
+  firebase_messaging: ^15.1.3
+  flutter_local_notifications: ^17.2.2
+
+  # GPS
+  geolocator: ^10.1.0
+
+  # Carte interactive
+  flutter_map: ^7.0.2
+  latlong2: ^0.9.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  generate: true
+  uses-material-design: true
+
+  assets:
+    - assets/models/agro_ai_care_model.tflite #dispo sur commande
+    - assets/models/labels.txt
+    - assets/images/

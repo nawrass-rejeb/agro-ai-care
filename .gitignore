@@ -1,0 +1,5 @@
+agro_ai_backend/venv/
+venv/
+.venv/
+__pycache__/
+.env
